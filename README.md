@@ -2,7 +2,7 @@
 An end-to-end GENAI-powered placement preparation system built using :
 - FASTAPI:Python framework used for (Backend)
 - OpenAI:Models used are  **text-embedding-3-small** and **gpt-4o-mini**
-- FAISS (Persistent RAG)
+- FAISS:(Persistent RAG)
 - PDF Processing
 - Conversation Memory
 - Streamlit (Frontend UI)
